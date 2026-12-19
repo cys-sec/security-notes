@@ -87,7 +87,7 @@ ssh -i ~/.ssh/id_ed25519_lab rocky@10.0.0.150 'whoami'
 - 原有 `~/.ssh` 只有 `authorized_keys`、`known_hosts`，没有默认私钥 → 用新文件名 `id_ed25519_lab`，**没有覆盖任何东西**
 - 公钥指纹：`SHA256:31APnUj2/KyqXUvaHLBdoXLSKliTjB7jK6tFpMJH6I`
 - 免密登录成功：`ssh -i … 'whoami'` → `rocky`
-- journal 里对应记录：`Accepted publickey for rocky from 10.0.0.150 port 48230 ssh2: ED25519 SHA256:31APnUj2…` ——**指纹和生成时一致**，证明用的就是这把钥匙
+- journal 里对应记录：`Accepted publickey for rocky from 10.0.0.150 port ***** ssh2: ED25519 SHA256:*********` ——**指纹和生成时一致**，证明用的就是这把钥匙
 
 ---
 
